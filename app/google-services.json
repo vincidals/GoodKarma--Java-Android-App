@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "238803554575",
+    "project_id": "goodkarma-65f46",
+    "storage_bucket": "goodkarma-65f46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238803554575:android:dc63b812de61ab9e48ee7a",
+        "android_client_info": {
+          "package_name": "com.example.goodkarma"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6K3G_poOv90ddA1sHnitUJb4DtCGhUkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

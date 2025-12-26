@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    //DEFAULT
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    //PRIMARY
+    <color name="pink">#f57e9a</color>
+    <color name="blue">#77cbc9</color>
+    <color name="yellow">#ffc559</color>
+
+    //ACCENTS
+    <color name="purple">#c5aded</color>
+    <color name="green">#b1d8b7</color>
+
+    //NEUTRALS
+    <color name="light">#f5f3f5</color>
+    <color name="dark">#49444b</color>
+    <color name="grey">#99909c</color>
+
+
+</resources>

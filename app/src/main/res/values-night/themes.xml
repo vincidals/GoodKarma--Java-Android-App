@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark Theme -->
+    <style name="Theme.GoodKarma" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/pink</item>
+        <item name="colorPrimaryVariant">@color/blue</item>
+        <item name="colorSecondary">@color/yellow</item>
+
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/dark</item>
+        <item name="colorSurface">@color/black</item>
+        <item name="colorSurfaceInverse">@color/light</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/light</item>
+        <item name="android:textColorPrimaryInverse">@color/dark</item>
+        <item name="android:textColorSecondary">@color/grey</item>
+
+        <!-- Accent Colors -->
+        <item name="colorAccent">@color/purple</item>
+        <item name="colorOnSecondary">@color/green</item>
+
+        <!-- Navigation & Status Bar -->
+        <item name="statusBarBackground">@color/dark</item>
+        <item name="statusBarForeground">@color/light</item>
+        <item name="android:navigationBarColor">@color/dark</item>
+
+        <item name="fontFamily">@font/codec_regular</item>
+    </style>
+
+
+</resources>

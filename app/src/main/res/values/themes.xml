@@ -1,0 +1,42 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Light Theme -->
+    <style name="Theme.GoodKarma" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/pink</item>
+        <item name="colorPrimaryVariant">@color/blue</item>
+        <item name="colorSecondary">@color/yellow</item>
+
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/light</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorSurfaceInverse">@color/dark</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/dark</item>
+        <item name="android:textColorPrimaryInverse">@color/light</item>
+        <item name="android:textColorSecondary">@color/grey</item>
+
+        <!-- Accent Colors -->
+        <item name="colorAccent">@color/purple</item>
+        <item name="colorOnSecondary">@color/green</item>
+
+        <!-- Navigation & Status Bar -->
+        <item name="statusBarBackground">@color/pink</item>
+        <item name="statusBarForeground">@color/light</item>
+        <item name="android:navigationBarColor">@color/light</item>
+
+        <item name="fontFamily">@font/codec_regular</item>
+    </style>
+
+    <style name="Theme.GoodKarma.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.GoodKarma.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.GoodKarma.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+
+</resources>

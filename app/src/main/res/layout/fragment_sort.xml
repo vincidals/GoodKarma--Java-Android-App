@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/recycleSort"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:circularflow_defaultRadius="20dp"
+    tools:context=".SortFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/linearLayout2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/pink"
+            android:orientation="vertical"
+            android:paddingBottom="10dp"
+            tools:layout_editor_absoluteX="-10dp"
+            tools:layout_editor_absoluteY="-12dp">
+
+            <View
+                android:id="@+id/view"
+                android:layout_width="match_parent"
+                android:layout_height="30dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="89dp"
+                android:background="@color/pink"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/imageView3"
+                    android:layout_width="127dp"
+                    android:layout_height="68dp"
+                    android:layout_margin="10dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/goodkarma_white" />
+
+                <TextView
+                    android:layout_width="194dp"
+                    android:layout_height="match_parent"
+                    android:gravity="left|center_vertical"
+                    android:text="Sort"
+                    android:textColor="@android:color/white"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <ImageButton
+                    android:id="@+id/sortBtn2"
+                    android:layout_width="63dp"
+                    android:layout_height="54dp"
+                    android:layout_margin="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:layout_weight="1"
+                    android:background="@color/pink"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/sort"
+                    android:tint="?attr/colorSurface" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="204dp"
+                android:orientation="vertical"
+                android:paddingLeft="20dp"
+                android:paddingRight="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="182dp"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="200dp"
+                            android:layout_height="160dp"
+                            android:layout_marginRight="10dp"
+                            app:cardBackgroundColor="@color/light"
+                            app:cardCornerRadius="20dp">
+
+                            <FrameLayout
+                                android:id="@+id/mapframe"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent">
+
+                            </FrameLayout>
+                        </androidx.cardview.widget.CardView>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/textView4"
+                                android:layout_width="141dp"
+                                android:layout_height="match_parent"
+                                android:paddingLeft="10dp"
+                                android:text="Location Radius"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:id="@+id/distanceText"
+                                android:layout_width="60dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:text="10"
+                                android:textAlignment="viewEnd"
+                                android:textColor="@color/white"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <SeekBar
+                            android:id="@+id/locationSlider"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:indeterminateTint="@color/grey"
+                            android:progressTint="@color/white"
+                            android:thumbTint="@color/white" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            app:cardBackgroundColor="@color/light"
+                            app:cardCornerRadius="20dp">
+
+                            <Spinner
+                                android:id="@+id/conditionSpinner"
+                                android:layout_width="match_parent"
+                                android:layout_height="54dp"
+                                android:layout_weight="1" />
+                        </androidx.cardview.widget.CardView>
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="5dp"
+                            app:cardBackgroundColor="@color/light"
+                            app:cardCornerRadius="20dp">
+
+                            <Spinner
+                                android:id="@+id/categorySpinner"
+                                android:layout_width="match_parent"
+                                android:layout_height="52dp"
+                                android:layout_weight="1" />
+                        </androidx.cardview.widget.CardView>
+
+                        <com.google.android.material.chip.ChipGroup
+                            android:id="@+id/ShippingOption"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:clipToPadding="false"
+                            app:singleSelection="true">
+
+                            <com.google.android.material.chip.Chip
+                                android:id="@+id/Pick_Up"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checkable="true"
+                                android:fontFamily="@font/codec_regular"
+                                android:gravity="left"
+                                android:hint="Pick Up"
+                                android:textSize="12sp"
+                                android:textStyle="bold"
+                                app:checkedIconTint="@color/light" />
+
+                            <com.google.android.material.chip.Chip
+                                android:id="@+id/Delivery"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checkable="true"
+                                android:fontFamily="@font/codec_regular"
+                                android:gravity="right"
+                                android:hint="Delivery"
+                                android:textSize="12sp"
+                                android:textStyle="bold"
+                                app:checkedIconTint="@color/light" />
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+                        </com.google.android.material.chip.ChipGroup>
+
+                        <Button
+                            android:id="@+id/sortBtnitems"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:backgroundTint="@color/light"
+                            android:text="Sort Listings"
+                            android:textColor="@color/dark"
+                            app:cornerRadius="20dp"
+                            tools:text="Sort" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerSortView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/linearLayout2" />
+
+        <ProgressBar
+            android:id="@+id/sortProgressBar"
+            style="@style/Widget.AppCompat.ProgressBar"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:foregroundTint="@color/pink"
+            android:indeterminateDrawable="@drawable/heartprogressgif"
+            android:indeterminateTint="@color/pink"
+            android:progressBackgroundTintMode="add"
+            android:progressTint="@color/pink"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:layout_editor_absoluteX="155dp"
+            tools:layout_editor_absoluteY="395dp"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/noListingsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No listings found"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:visibility="gone"
+            app:layout_constraintTop_toBottomOf="@+id/linearLayout2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginTop="20dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>
